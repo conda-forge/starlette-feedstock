@@ -29,8 +29,9 @@ outputs:
         - hatchling
         - pip
         - python ${{ python_min }}.*
+        - uv-dynamic-versioning
       run:
-        - anyio >=4,<5
+        - anyio >=4.0.0,<5
         - python >=${{ python_min }}
         - typing_extensions >=4.10.0
     tests:
