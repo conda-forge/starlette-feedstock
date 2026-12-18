@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.10.0"
+  version: "1.11.0"
   python_check_max: "3.15"
 
 recipe:
@@ -11,7 +11,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/s/starlette/starlette-${{ version }}.tar.gz
-  sha256: b8399098d4c1e3522734f7235dc79b1fc967f96cf139c81e0fa30479e0685f9b
+  sha256: ca68fc7a0d5d20a43b12f006f184b6a4d92f4b02dbf0c5a473b17ab3535758fa
 
 build:
   number: 0
